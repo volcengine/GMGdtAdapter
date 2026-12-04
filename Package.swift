@@ -20,7 +20,7 @@ let package = Package(
         .binaryTarget(
             name: "GMGdtAdapter",
             url: "\(mainURL)/CSJMGdtAdapter/4.16.10.0/CSJMGdtAdapter.zip",
-            checksum: "28fa241f5438bda501b2d268563aa1e4d85156381e38f28a98e58b523a8e3b5b"
+            checksum: "9a1ef6557a474acd72e8fb18004b53ee77db02f269b1f39ab6293c294af3baaa"
         ),
         .testTarget(
             name: "GMGdtAdapterTests",
