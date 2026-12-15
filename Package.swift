@@ -14,13 +14,13 @@ let package = Package(
         )
     ],
     dependencies: [
-        .package(url: "git@github.com:volcengine/Ads-CN.git", from: "7.8.15")
+        .package(url: "git@github.com:volcengine/Ads-CN.git", from: "8.0.0")
     ],
     targets: [
         .binaryTarget(
             name: "GMGdtAdapter",
-            url: "\(mainURL)/CSJMGdtAdapter/4.16.10.0/CSJMGdtAdapter.zip",
-            checksum: "9a1ef6557a474acd72e8fb18004b53ee77db02f269b1f39ab6293c294af3baaa"
+            url: "\(mainURL)/CSJMGdtAdapter/4.16.12.1/CSJMGdtAdapter.zip",
+            checksum: "adfc75b5a993a45d34632a059d33ae0bb507ba5f8bce77af3f9424c3a194f2a0"
         ),
         .testTarget(
             name: "GMGdtAdapterTests",
